@@ -1,0 +1,11 @@
+As a registered user
+I want to change my notification preferences
+So that I can control what notifications I receive and how I receive them
+
+Acceptance Criteria:
+1. User can toggle email notifications on/off
+2. User can toggle mobile push notifications on/off
+3. User can select notification frequency (immediate, daily digest, weekly digest)
+4. User can customize notification types (news, updates, mentions, replies)
+5. Settings are saved immediately when changed
+6. User receives confirmation when settings are saved
